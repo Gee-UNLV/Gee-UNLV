@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**Gee-UNLV/Gee-UNLV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Gee 👋
 
-Here are some ideas to get you started:
+I'm a Computer Science graduate and IT professional currently expanding my skills in data analytics and data engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- 🎓 Computer Science graduate from UNLV
+- 💻 IT Service Desk and Business Critical Operations experience
+- 📊 Interested in data analytics and data engineering
+- 🌱 Currently learning Python, SQL, and data visualization
+- 🏆 First Place – UNLV Senior Design Competition, Computer Science Category
+
+## Technical Skills
+
+**Previous Experience:** C++, HTML, CSS, ServiceNow, Active Directory
+
+**Currently Learning:** Python, SQL, Git, GitHub, Data Analytics
+
+## Featured Project
+
+### [Rebel Remind](https://github.com/Gee-UNLV/chrome-extension)
+
+An award-winning collaborative Chrome extension designed to help UNLV students stay informed about assignments, notifications, and campus events.
+
+I contributed to frontend development, UI design, dropdown menus, expandable sections, and multi-page navigation.
+
+🏆 First Place – Computer Science Senior Design Competition
+
+## Current Goals
+
+- Complete Data Analytics Professional Certificate
+- Develop strong Python and SQL skills
+- Build independent data analytics projects
